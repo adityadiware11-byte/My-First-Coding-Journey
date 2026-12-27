@@ -55,7 +55,7 @@ Real-World Projects
 
 My Philosophy
 
-"Every expert was once a beginner. Consistency, curiosity, and practice make progress possible."
+Every expert was once a beginner. Consistency, curiosity, and practice make progress possible.
 
 I believe in learning something new every day and improving through practical experience.
 
